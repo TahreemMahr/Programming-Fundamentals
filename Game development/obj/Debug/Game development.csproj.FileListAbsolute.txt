@@ -1,0 +1,13 @@
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\bin\Debug\Game development.exe.config
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\bin\Debug\Game development.exe
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\bin\Debug\Game development.pdb
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\bin\Debug\EZInput.dll
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\bin\Debug\EZInput.xml
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game development.csproj.AssemblyReference.cache
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game_development.Form1.resources
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game_development.Properties.Resources.resources
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game development.csproj.GenerateResource.cache
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game development.csproj.CoreCompileInputs.cache
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game dev.979095B2.Up2Date
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game development.exe
+C:\Users\Tahreem\Desktop\C#1\Game development\Game development\obj\Debug\Game development.pdb
